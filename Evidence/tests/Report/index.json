@@ -1,0 +1,59 @@
+{
+	"devices": [
+		{
+			"deviceName": "Zzw",
+			"instance": "E950E8C340B9CB93A450FBBC0CB7D2DE",
+			"instanceName": "Zzw-37200",
+			"platform": "WindowsEditor",
+			"oSVersion": "Windows 11 (24H2) [10.0.26100.7462] ",
+			"model": "Default",
+			"gPU": "NVIDIA GeForce RTX 4060 Laptop GPU",
+			"cPUModel": "AMD Ryzen 7 7840H w/Radeon 780M Graphics",
+			"rAMInGB": 16,
+			"renderMode": "SM6",
+			"rHI": "",
+			"appInstanceLog": ""
+		}
+	],
+	"reportCreatedOn": "2026.12.30-03.35.14",
+	"succeeded": 2,
+	"succeededWithWarnings": 0,
+	"failed": 0,
+	"notRun": 0,
+	"inProcess": 0,
+	"totalDuration": 0.071084305644035339,
+	"comparisonExported": false,
+	"comparisonExportDirectory": "",
+	"tests": [
+		{
+			"testDisplayName": "GuardAndTiming",
+			"fullTestPath": "Luming.Combat.GuardAndTiming",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"E950E8C340B9CB93A450FBBC0CB7D2DE"
+			],
+			"duration": 0.068261601030826569,
+			"dateTime": "2026.12.30-03.35.14",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "ThreeClear",
+			"fullTestPath": "Luming.Progression.ThreeClear",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"E950E8C340B9CB93A450FBBC0CB7D2DE"
+			],
+			"duration": 0.0028227008879184723,
+			"dateTime": "2026.12.30-03.35.14",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		}
+	]
+}

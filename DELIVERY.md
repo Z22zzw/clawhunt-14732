@@ -1,41 +1,24 @@
-# DELIVERY · #14732 鹿鸣营地 UE5 横版格斗（专家）
+# DELIVERY — #14732 鹿鸣营地（LumingCampFighter）
 
-本地交付，未公开传仓库、未提交平台。平台托管 $113，截止 2027-01-01 09:47 CST（委托口径）。
+## 实际结果
 
-## 交付清单
+2026-12-30 实际 UE5.9 Windows 原生验证已通过，独立视觉亲验 ≥80 放行。最终剪纸夜营版双工程编辑器编译、两项原生自动化用例、Windows成品构建和真实实机均exit0，22张唯一原图。三阶段1190/600、1310/750、1271/900全部达标，连续3/3解锁附加挑战并实测进入夜巡；保持原版规则、输入时点与102文件工作流比对一致。视觉层原生UE Canvas依据实际角色位置、动作和状态实时绘制；未使用GDI模拟冒充实机。平台完整题面当前HTTP403，按Evan的实际委托核对。
 
-| 题面要求 | 交付物 | 状态 |
-|---|---|---|
-| 原始需求 | `docs/01-original-requirements.md`（选题+AC-1…AC-8+计分+非目标） | ✅ |
-| 起始工程/素材 | `starter/`（UE 工程骨架+TODO 桩+数据模板+自检测试） | ✅ |
-| 可复现运行环境 | `docs/06-run-environment.md`（UE 5.3+ / Python 3.10+） | ✅ |
-| 参考成品 | `LumingCampFighter/`（.uproject、Source C++ 7 类、Config×3、Content/Data JSON、Blueprint 说明） | ✅ 代码齐全，真机未跑（见未验证） |
-| 三阶段关卡数据 | `Content/Data/stages.json` + C++ 阶段表（守营门/林间试炼/夜巡首领，目标=防御≥3/Counter≥2/连击≥4，达标线 600/750/900） | ✅ |
-| 连续三次达标解锁 | `StageProgression`（C++）+ `combat_sim.StageProgression`：达标=胜∧分∧目标，1→2→3 顺序连达解锁「夜巡无尽」，失败清零、防刷关、解锁永久、阶段不回锁 | ✅ 无头实测 |
-| 可执行测试 | `tests/headless/`（模拟器加载同一 JSON；防守/时机/重复命中/连达/一致性/试玩） | ✅ 33/33 通过 |
-| 测试记录 | `tests/results/test-record.md` + `.json`（自动生成） | ✅ |
-| Agent 试玩+rubric | `playtest/agent_playtest.py` + `docs/04-agent-playtest-rubric.md`（100 分 rubric+一票否决） | ✅ 无头试玩完成 |
-| 来源授权 | `SOURCE_AND_RIGHTS.md`（全原创程序化，覆盖 AI 训练/评测与改写加工） | ✅ |
-| 加分项 | `docs/05-design-changelog-ai-trace.md`（改版记录/AI 轨迹/试玩反馈） | ✅ |
+- [可编辑起始工程](Starter/LumingCampStarter/LumingCampStarter.uproject)
+- [可玩参考工程](Reference/LumingCampFighter/LumingCampFighter.uproject)
+- [需求原文](Original.md) · [来源说明](Rights.md) · [重新构建脚本](Verify/RebuildNative.ps1)
+- [真实输入/打包/测试索引](Evidence/NativeIndex.json) · [最终运行退出](Evidence/Play/exit.json) · [UE原生规则结果](Evidence/tests/Report/index.json) · [完整实机原图](Evidence/Frames) · [文件哈希与去敏清单](Evidence/Manifest.json)。
 
-## 测试结果（亲验，2026-12-29 容器内）
+## 如何运行、复验和构建
 
-- `python3 tests/headless/run_tests.py` → **33 tests OK，退出码 0**
-  （防守 6、时机 7、重复命中 6、三阶段/解锁 8、计分/数据 2、数据一致性 1、Agent 试玩 3）。
-- `python3 playtest/agent_playtest.py` → 三阶段 KO 达标：
-  守营门 16.33s 满血 1112/600（完美格挡×3）；林间试炼 10.72s 1125/750（Counter×2、最高连击 7）；
-  夜巡首领 16.27s 1301/900（Counter×5、连击 4）；连达 3/3，附加挑战解锁 ✅。
-- 起始工程自检：模板解析绿，TODO 未填项按设计报红并列清单（作业状态正确）。
-- 全部 JSON 可解析；6 张程序化 SVG 合法 XML；无密钥/隐私字符串；共 60 个文件，约 312K。
+安装合法 UE 5.9、Visual Studio 2022 17.14+ 或 Visual Studio 2026 18.0+ 的适用 C++ 工具链、Windows SDK 10.0.22621 或以上、.NET Framework 4.8 SDK。以参考工程 .uproject 打开编辑器，点击 Play，按画面底栏键位开始、试玩。可在 UE Automation 测试中运行 Luming.Combat.GuardAndTiming 与 Luming.Progression.ThreeClear。Windows PowerShell 从仓库根目录执行：
+    
+    powershell -NoProfile -File Verify/RebuildNative.ps1 -EngineRoot "E:\UnrealEditor"
 
-## 未验证项（明说）
+替换为本机实际引擎安装路径。相对路径脚本按已验证的原生构建参数整理，已经执行并有回执的是 Evidence 中记录的原始构建/测试，而非声称这个发布副本已重新下载复跑。Windows 打包成功后，在 LocalBuild/Archive/Windows 启动 LumingCampFighter.exe。
 
-1. **UE5 真机未跑**：容器无 Unreal Engine，C++ 未经 UBT 编译、未在编辑器 Play 验证。
-   代码按 UE 5.3 API 编写并与无头模拟逐条对齐（一致性测试防数据漂移），
-   但编译错误/运行时表现需验收方在 UE 5.3+ 首开时确认；若有编译问题，
-   优先查 `CombatTypes.h` 静态表与 `LumingHUD` Canvas 接口。
-2. **无二进制资产**：.umap/.uasset 刻意不随附（零资产代码生成可玩），
-   Blueprint/UMG/EnhancedInput 为文档中的可选升级路径，未实作。
-3. **真人手感未验**：6 帧完美格挡窗口对真人偏严（bot 帧级反应），
-   调参入口 `moves.json defense.parry_window_frames`（改后同步 C++ 常量）。
-4. 未公开仓库、未提交平台——按委托要求停在本地，等 William/Evan 指示。
+## Windows 成品公开边界
+
+原始Windows包已真实打包并完整游戏实测，原始EXE/PAK的哈希、字节和运行回执在 NativeIndex 中。因原始编译产物内有本机工程路径，按交付方要求，**原始 EXE/PDB/PAK 不随公共仓库、也不随 Release 公开**。源码参考工程可编辑、Play及重新打包；没有附独立可下载EXE。临时缓存和调试符号不入仓。保留本地原始文件，公开日志仅对绝对本机路径和个人标识去敏；清单记录原件及副本各自SHA-256，不把去敏副本冒充原始。截图原图未改。
+
+所述视觉亲验不等于买家验收或回款。

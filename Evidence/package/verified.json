@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-30T11:38:29+08:00",
+  "order": "14732",
+  "playtested": false,
+  "files": {
+    "Archive\\Windows\\LumingCampFighter\\Binaries\\Win64\\LumingCampFighter.exe": {
+      "bytes": 367397376,
+      "sha256": "07c8219e507fa3d84d4f26e0d1c0184e0333640aa577a2e4edac59463c253310"
+    },
+    "Archive\\Windows\\LumingCampFighter\\Content\\Paks\\LumingCampFighter-Windows.pak": {
+      "bytes": 21739918,
+      "sha256": "d7a9612713deb74c53ac18ebbb3500868417ebada6cd87f9c975a25be76c0919"
+    },
+    "uebp_LogFolder\\Log.txt": {
+      "bytes": 199645,
+      "sha256": "b37027e62473aa669b747f7914ffa315bb8e7c04f57ef5a7b75bc4b267919c18"
+    }
+  }
+}

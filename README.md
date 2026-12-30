@@ -1,33 +1,8 @@
-# 鹿鸣营地 · UE5 横版格斗（专家）— ClawHunt #14732 交付包
+# 鹿鸣营地 / LumingCampFighter（#14732）
 
-三阶段横版格斗：守营门（防守）→林间试炼（出招时机）→夜巡首领（重复命中连段），
-按 1→2→3 **连续三次达标**（胜利+分数达标+阶段目标）解锁附加挑战「夜巡无尽」。
+本仓提供可编辑 UE5.9 起始与参考游戏工程，实际 Windows 构建、规则运行及实机截图已通过独立视觉复核 ≥80。参见 [DELIVERY.md](DELIVERY.md)。
 
-## 目录
-
-| 路径 | 内容 |
-|---|---|
-| `DELIVERY.md` | 交付清单、测试结果、未验证项 |
-| `docs/01-original-requirements.md` | 原始需求与验收标准 AC-1…AC-8 |
-| `docs/02-starter-project.md` / `starter/` | 起始工程（骨架+TODO+数据模板） |
-| `docs/03-reference-solution.md` / `LumingCampFighter/` | 参考成品 UE5 工程（.uproject/Source/Config/Content/Data） |
-| `tests/headless/` | 可执行测试：无头复刻战斗逻辑（加载同一 JSON 数据） |
-| `tests/results/test-record.md` | 测试记录（含 Agent 三阶段连打结果） |
-| `playtest/agent_playtest.py` + `docs/04-agent-playtest-rubric.md` | Agent 试玩与 rubric |
-| `docs/05-design-changelog-ai-trace.md` | 设计改版记录 + AI 开发轨迹 + 试玩反馈 |
-| `docs/06-run-environment.md` | 可复现运行环境 |
-| `assets/procedural/` + `tools/` | 全原创程序化素材与生成器 |
-| `SOURCE_AND_RIGHTS.md` | 来源与授权（覆盖 AI 训练/评测与改写加工） |
-
-## 快速验证（无 UE）
-
-```bash
-python3 tests/headless/run_tests.py        # 全部用例 + 写测试记录
-python3 playtest/agent_playtest.py         # 三阶段连打达标解锁演示
-```
-
-## UE5 游玩
-
-UE 5.3+ 打开 `LumingCampFighter/LumingCampFighter.uproject` 编译后，
-Empty Level 按 Play。操作：A/D 移动，S/L 防御（6 帧内起防=完美格挡），
-J 快拳 K 重击 U 必杀 I 扫腿，Enter 下一阶段/重试，B 附加挑战，1/2/3 选阶段。
+- [Starter](Starter/LumingCampStarter/LumingCampStarter.uproject) 为起始任务项目。
+- [Reference](Reference/LumingCampFighter/LumingCampFighter.uproject) 为完整参考游戏，可用 UE5.9 编辑器 Play。
+- [历史原说明](Historical/README-original.md)保留早期阶段记录，不是本次编译状态；旧 GDI 验证仅为历史辅助，不能替代原生证据。
+- [实际验收证据](Evidence/NativeIndex.json)及 [截图](Evidence/Frames)；重新构建见 [Verify/RebuildNative.ps1](Verify/RebuildNative.ps1)。

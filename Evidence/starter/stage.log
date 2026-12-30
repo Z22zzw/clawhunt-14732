@@ -1,0 +1,172 @@
+Log started at 12/30/2026 10:55:51 (2026-12-30T02:55:51Z)
+Resolved project argument <WORKSPACE>\14732\starter\LumingCampStarter\LumingCampStarter.uproject to <WORKSPACE>\14732\starter\LumingCampStarter\LumingCampStarter.uproject
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at <LOCAL-PATH>
+No config file at <LOCAL-PATH>
+Configuration will be read from:
+  <LOCAL-PATH>
+No project scope config file at <WORKSPACE>\14732\starter\LumingCampStarter\Saved\UnrealBuildTool\BuildConfiguration.xml. Creating default.
+Reading configuration file from: <LOCAL-PATH>
+Reading configuration file from: <WORKSPACE>\14732\starter\LumingCampStarter\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from: <LOCAL-PATH>
+Log file: <WORKSPACE>\outputs\14732\starter-20261230-105551-112950\stage.log
+
+Setting temp directory to '<WORKSPACE>\tmp\tmp\UnrealBuildTool\e05002d3'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at <LOCAL-PATH>
+Executing up to 1 actions based on MaxProcessorCount override
+Found Windows 10 SDK root at <LOCAL-PATH>
+Found Windows 10 SDK version 10.0.22621.0 at <LOCAL-PATH>
+Found Universal CRT version 10.0.22621.0 at <LOCAL-PATH>
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.22621.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.22621.0, Version_AutoSdk=10.0.26100.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WasmPlatformFactory
+Command line: <LOCAL-PATH><WORKSPACE>\14732\starter\LumingCampStarter\LumingCampStarter.uproject -NoHotReloadFromIDE -NoEngineChanges -Log=<WORKSPACE>\outputs\14732\starter-20261230-105551-112950\stage.log -MaxParallelActions=1 -NoPCH -UBARootDir=<WORKSPACE>\tmp\UBA -UBAStoreCapacityGb=2 -NoUBA -NoXGE -NoFASTBuild -NoSNDBS
+UbaSessionServer - Disable remote execution (remote sessions will finish current processes)
+Creating makefile for LumingCampStarterEditor (no existing makefile)
+Skipping <LOCAL-PATH>
+Skipping <LOCAL-PATH>
+Compiling <WORKSPACE>\14732\starter\LumingCampStarter\Intermediate\Build\BuildRules\LumingCampStarterModuleRules.dll: Assembly does not exist
+Compiler: <LOCAL-PATH>
+Linker: <LOCAL-PATH>
+Library Manager: <LOCAL-PATH>
+Resource Compiler: <LOCAL-PATH>
+Resource Converter: <LOCAL-PATH>
+Using EngineIncludeOrderVersion.Unreal5_9 for target LumingCampStarterEditor.Target.cs
+Building UnrealEditor - LumingCampStarterEditor - Win64 - Development
+Warning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.
+VerseVMBytecodeGenerator.Generate, generating CPP headers in: '<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+Found 5 shared PCH headers (listed in order of preference):
+	UnrealEd
+	Engine
+	Slate
+	CoreUObject
+	Core
+Parsing headers for LumingCampStarterEditor
+  Running Internal UnrealHeaderTool <WORKSPACE>\14732\starter\LumingCampStarter\LumingCampStarter.uproject <WORKSPACE>\14732\starter\LumingCampStarter\Intermediate\Build\Win64\LumingCampStarterEditor\LumingCampStarterEditor.uhtmanifest -WarningsAsErrors -installed
+UHT compiled-in object format Default
+Step - Parse Headers
+Reading engine version from file: <LOCAL-PATH>
+Got engine version 5.9.0
+Step - Populate symbol table
+Step - Exports
+       Exporter Stats skipped
+       Exporter Json skipped
+       Running exporter CodeGen
+       Running exporter ClassManifest
+UHT processed LumingCampStarterEditor in 15.307005 seconds (5 generated files written)
+Building LumingCampStarterEditor...
+===== Toolchain Information =====
+Using ISPC compiler (<LOCAL-PATH>
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.50.35741 toolchain (<LOCAL-PATH>
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 7 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 15.22 GB physical, 24.97 GB/48.04 GB committed
+  UBA Storage capacity 2 GB
+  UBA RootDir <WORKSPACE>\tmp\UBA
+Cache bucket 2611342960 used. Action: Compile [x64] LumingCampStarter.cpp ()
+Cache bucket 416513229 used. Action: Compile [x64] Module.LumingCampStarter.gen.cpp ()
+All processes queued
+[1/7] Compile [x64] LumingCampStarter.cpp [NoUba]
+[2/7] Compile [x64] Module.LumingCampStarter.gen.cpp [NoUba]
+[3/7] Compile [x64] PerModuleInline.gen.cpp [NoUba]
+[4/7] Link [x64] UnrealEditor-LumingCampStarter.lib [NoUba]
+[5/7] Compile Resource [x64] Default.rc2 [NoUba]
+[6/7] Link [x64] UnrealEditor-LumingCampStarter.dll [NoUba]
+[7/7] WriteMetadata LumingCampStarterEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 27.32 seconds
+Output binary: <LOCAL-PATH>
+WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+
+Result: Succeeded
+
+Timeline:
+[  0.818] +71.803 UnrealBuildTool
+   0.818          [  0.824]  +0.810 Main
+   0.818             0.824          [  0.867]  +0.382 XmlConfig.ReadConfigFiles()
+   0.818             0.824          [  1.262]  +0.001 FileMetadataPrefetch.QueueEngineDirectory()
+   0.818             0.824          [  1.292]  +0.107 AddTelemetry
+   0.818             0.824          [  1.421]  +0.001 SingleInstanceMutex.Acquire()
+   0.818             0.824          [  1.423]  +0.212 RegisterPlatforms
+   0.818             0.824             1.423          [  1.423]  +0.212 UEBuildPlatform.RegisterPlatforms()
+   0.818          [  1.672]  +0.074 TargetDescriptor.ParseCommandLine()
+   0.818          [  1.849]  +9.178 RulesCompiler.CreateTargetRulesAssembly()
+   0.818             1.849          [  2.452]  +0.185 EngineRulesPlugins
+   0.818             1.849          [  2.647]  +0.668 EngineRulesFetchDirs
+   0.818             1.849          [  3.315]  +0.003 Finding engine modules
+   0.818             1.849          [  3.319]  +0.000 Finding engine modules
+   0.818             1.849          [  3.319]  +0.000 Finding engine modules
+   0.818             1.849          [  3.320]  +0.000 Finding engine modules
+   0.818             1.849          [  3.320]  +0.000 Finding engine modules
+   0.818             1.849          [  3.320]  +0.000 Finding engine modules
+   0.818             1.849          [  3.320]  +0.010 Finding plugin modules
+   0.818             1.849          [  3.331]  +0.092 EngineRulesAssembly
+   0.818             1.849          [  3.423]  +0.010 ProgramRulesAssembly
+   0.818             1.849             3.423          [  3.423]  +0.001 Finding program modules
+   0.818             1.849             3.423          [  3.424]  +0.000 Finding program targets
+   0.818             1.849             3.423          [  3.425]  +0.000 Finding program modules
+   0.818             1.849             3.423          [  3.425]  +0.000 Finding program targets
+   0.818             1.849             3.423          [  3.425]  +0.000 Finding program modules
+   0.818             1.849             3.423          [  3.425]  +0.000 Finding program targets
+   0.818             1.849             3.423          [  3.425]  +0.000 Finding program modules
+   0.818             1.849             3.423          [  3.425]  +0.000 Finding program targets
+   0.818             1.849             3.423          [  3.425]  +0.000 Finding program modules
+   0.818             1.849             3.423          [  3.425]  +0.000 Finding program targets
+   0.818             1.849             3.423          [  3.425]  +0.000 Finding program modules
+   0.818             1.849             3.423          [  3.425]  +0.000 Finding program targets
+   0.818             1.849          [  3.434]  +7.593 ProjectRulesAssembly
+   0.818             1.849             3.434          [  3.438]  +7.579 Compiling rules assembly (LumingCampStarterModuleRules.dll)
+   0.818          [  2.373]  +0.000 Checking dependent timestamps
+   0.818          [ 11.027]  +0.456 RulesAssembly.CreateTargetRules()
+   0.818          [ 11.670]  +0.007 CppDependencyCache
+   0.818          [ 11.680]  +0.001 CppDependencyCache
+   0.818          [ 11.703] +19.796 LumingCampStarterEditor Win64 Development
+   0.818            11.703          [ 13.039]  +0.022 UEBuildTarget.PreBuildSetup().ValidatePlugins
+   0.818            11.703          [ 13.062]  +0.123 UEBuildTarget.PreBuildSetup().ValidateModules
+   0.818            11.703          [ 13.794] +14.391 UHTExecution.SetupUObjectModules()
+   0.818            11.703          [ 29.172]  +0.317 UHTManifest
+   0.818            11.703          [ 29.463]  +0.530 UEBuildBinary.Build()
+   0.818            11.703          [ 29.489] +15.316 Executing UnrealHeaderTool
+   0.818            11.703          [ 29.993]  +0.000 CacheInlineGenCppData
+   0.818            11.703          [ 31.423]  +0.000 WaitOnWrites
+   0.818            11.703          [ 31.502]  +0.157 SavingMakefile
+   0.818            11.703          [ 44.812]  +0.044 UHTExecution.UpdateTimestamps()
+   0.818          [ 31.505] +13.307 UHTWait
+   0.818          [ 44.863]  +0.000 CppDependencyCache
+   0.818          [ 44.863]  +0.122 Preparing ActionGraph
+   0.818            44.863          [ 44.863]  +0.005 ActionGraph.CheckForConflicts
+   0.818            44.863          [ 44.869]  +0.009 ActionGraph.CheckPathLengths
+   0.818            44.863          [ 44.887]  +0.010 LinkActions
+   0.818            44.863            44.887          [ 44.897]  +0.000 DetectActionGraphCycles
+   0.818            44.863          [ 44.900]  +0.000 GatherPrerequisiteActions
+   0.818            44.863          [ 44.902]  +0.001 Reading action history
+   0.818            44.863          [ 44.905]  +0.000 CppDependencyCacheWait
+   0.818            44.863          [ 44.910]  +0.034 GatherOutdatedActions
+   0.818            44.863            44.910          [ 44.910]  +0.033 Cache individual outdated actions
+   0.818            44.863            44.910          [ 44.943]  +0.001 Cache outdated actions based on recursive prerequisites
+   0.818            44.863          [ 44.952]  +0.008 LinkActions
+   0.818            44.863            44.952          [ 44.952]  +0.000 DetectActionGraphCycles
+   0.818            44.863          [ 44.965]  +0.001 DeleteOutdatedProducedItems
+   0.818            44.863          [ 44.967]  +0.012 SaveActionHistory
+   0.818            44.863          [ 44.983]  +0.002 CreateDirectoriesForProducedItems
+   0.818          [ 45.009] +27.341 ActionGraph.ExecuteActions()
+   0.818            45.009          [ 45.026]  +1.316 GarbageCollect
+   0.818          [ 72.352]  +0.000 Deploying targets
+   0.818          [ 72.357]  +0.000 DisconnectCache
+   0.818          [ 72.434]  +0.002 SaveCasTable
+   0.818          [ 72.445]  +0.166 Saving caches
+   0.818          [ 72.612]  +0.001 FileMetadataPrefetch.Stop()
+   0.818          [ 72.613]  +0.005 TelemetryService.FlushEvents

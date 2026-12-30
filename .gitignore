@@ -1,3 +1,12 @@
-__pycache__/
-*.pyc
-.DS_Store
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.pdb
+*.sln
+*.log
+!Evidence/**/*.log
+.env
+.env.*
+LocalBuild/

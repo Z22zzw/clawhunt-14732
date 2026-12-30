@@ -1,0 +1,1 @@
+{"Category":"Games","Description":"Starter project for 鹿鸣营地 Luming Camp Fighter (#14732). Implement the TODOs; see ../README.md and ../../docs/01-original-requirements.md.","EngineAssociation":"5.9","FileVersion":3,"Modules":[{"LoadingPhase":"Default","Name":"LumingCampStarter","Type":"Runtime"}],"Plugins":[{"Enabled":true,"Name":"EnhancedInput"}]}

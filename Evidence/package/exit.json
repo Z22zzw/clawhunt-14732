@@ -1,0 +1,28 @@
+{
+  "exitCode": 0,
+  "lowestMiB": 1688,
+  "stop": "",
+  "jobOnlyTrims": [
+    {
+      "at": "2026-12-30T11:36:16+08:00",
+      "process": "link.exe",
+      "freeBeforeMiB": 1826,
+      "ok": true,
+      "code": 0
+    },
+    {
+      "at": "2026-12-30T11:36:26+08:00",
+      "process": "link.exe",
+      "freeBeforeMiB": 1811,
+      "ok": true,
+      "code": 0
+    },
+    {
+      "at": "2026-12-30T11:36:36+08:00",
+      "process": "link.exe",
+      "freeBeforeMiB": 1688,
+      "ok": true,
+      "code": 0
+    }
+  ]
+}

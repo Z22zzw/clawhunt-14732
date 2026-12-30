@@ -1,0 +1,14 @@
+{
+  "exitCode": 0,
+  "lowestMiB": 1844,
+  "stop": "",
+  "jobOnlyTrims": [
+    {
+      "at": "2026-12-30T11:35:06+08:00",
+      "process": "UnrealEditor-Cmd.exe",
+      "freeBeforeMiB": 1844,
+      "ok": true,
+      "code": 0
+    }
+  ]
+}

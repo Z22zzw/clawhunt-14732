@@ -1,0 +1,43 @@
+{
+  "verifiedInputs": {
+    "sdk": "sdk-20261230-105546-986666",
+    "starter": "starter-20261230-105551-112950",
+    "reference": "reference-20261230-113349-251871",
+    "tests": "tests-20261230-113421-724958"
+  },
+  "gate": {
+    "sample": {
+      "time": "2026-12-30T11:35:17+08:00",
+      "MiB": 4282,
+      "C": 6152,
+      "D": 16821,
+      "heavy": []
+    },
+    "preflight": "Preflight-20261230-113516-676.json",
+    "blocked": []
+  },
+  "args": [
+    "<LOCAL-PATH>",
+    "<LOCAL-PATH>",
+    "-NoCompile",
+    "-NoCompileUAT",
+    "BuildCookRun",
+    "-project=<WORKSPACE>\\14732\\V\\LumingCampFighter\\LumingCampFighter.uproject",
+    "-installed",
+    "-noP4",
+    "-platform=Win64",
+    "-clientconfig=Development",
+    "-build",
+    "-skipbuildeditor",
+    "-cook",
+    "-map=/Engine/Maps/Entry",
+    "-stage",
+    "-pak",
+    "-archive",
+    "-archivedirectory=<WORKSPACE>\\outputs\\14732\\package-20261230-113517-054554\\Archive",
+    "-unattended",
+    "-NoZenAutoLaunch",
+    "-ubtargs=-MaxParallelActions=1 -NoPCH -UBARootDir=<WORKSPACE>\\tmp\\UBA -UBAStoreCapacityGb=2 -NoUBA -NoXGE -NoFASTBuild -NoSNDBS",
+    "-AdditionalCookerOptions=-SkipZenStore -DisablePlugins=AndroidFileServer -DDC=(InstalledEnginePak,Local) -LocalDataCachePath=<WORKSPACE>\\tmp\\UE-LocalDataCachePath -UserDir=<WORKSPACE>\\outputs\\14732\\package-20261230-113517-054554\\User -NoShaderWorker -NoSound -NoSplash -CookProcessCount=1 -corelimit=2 -CookDir=<LOCAL-PATH>"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "changed": [
+    "LumingHUD.cpp",
+    "LanternStage.inl"
+  ],
+  "originalR31Intact": true,
+  "commandsEqualAfterPathNormalization": true,
+  "captureTimesEqual": true,
+  "centralBox": [
+    285,
+    333,
+    1635,
+    890
+  ],
+  "results": [
+    {
+      "client": "16ac374e42793a5a5c5babbb55c33acd48b520767d4d2fca358142a44fdd7d21",
+      "run": "play-20261230-111225-071467",
+      "timelineFiles": 102,
+      "captured": 22,
+      "centralContrast": {
+        "001-camp": 0.0,
+        "002-guard": 0.0,
+        "003-after-guard": 0.0,
+        "004-guard-goal": 37.918,
+        "005-opener": 37.523,
+        "006-follow-up": 36.125,
+        "007-chain": 36.194,
+        "008-round1": 36.364,
+        "009-trail": 38.298,
+        "010-intercept": 34.983,
+        "011-round2-goal": 34.673,
+        "012-blowback": 36.881,
+        "013-round2": 35.257,
+        "014-chief": 38.14,
+        "015-exchange": 34.38,
+        "016-round3-goal": 35.85,
+        "017-pressure": 34.59,
+        "018-closing": 35.123,
+        "019-round3": 35.589,
+        "020-bonus": 37.787,
+        "021-sweep": 35.605,
+        "022-night-watch": 35.497
+      },
+      "distinct": 22
+    },
+    {
+      "client": "802ac4b56e8b2854f488321ce34cd7367ae736d05b56cf115db44ef2f77012f2",
+      "run": "play-20261230-113159-860415",
+      "timelineFiles": 102,
+      "captured": 22,
+      "centralContrast": {
+        "001-camp": 96.546,
+        "002-guard": 96.483,
+        "003-after-guard": 96.398,
+        "004-guard-goal": 96.352,
+        "005-opener": 97.711,
+        "006-follow-up": 97.048,
+        "007-chain": 97.948,
+        "008-round1": 92.951,
+        "009-trail": 97.881,
+        "010-intercept": 97.661,
+        "011-round2-goal": 97.596,
+        "012-blowback": 97.944,
+        "013-round2": 92.806,
+        "014-chief": 93.328,
+        "015-exchange": 93.757,
+        "016-round3-goal": 92.99,
+        "017-pressure": 93.109,
+        "018-closing": 93.445,
+        "019-round3": 92.613,
+        "020-bonus": 94.819,
+        "021-sweep": 94.375,
+        "022-night-watch": 94.904
+      },
+      "distinct": 22
+    },
+    {
+      "client": "07c8219e507fa3d84d4f26e0d1c0184e0333640aa577a2e4edac59463c253310",
+      "run": "play-20261230-113837-961275",
+      "timelineFiles": 102,
+      "captured": 22,
+      "centralContrast": {
+        "001-camp": 69.414,
+        "002-guard": 69.294,
+        "003-after-guard": 69.413,
+        "004-guard-goal": 69.419,
+        "005-opener": 69.731,
+        "006-follow-up": 68.522,
+        "007-chain": 69.835,
+        "008-round1": 64.921,
+        "009-trail": 70.556,
+        "010-intercept": 69.45,
+        "011-round2-goal": 69.511,
+        "012-blowback": 69.271,
+        "013-round2": 65.177,
+        "014-chief": 70.243,
+        "015-exchange": 70.198,
+        "016-round3-goal": 69.23,
+        "017-pressure": 70.111,
+        "018-closing": 70.027,
+        "019-round3": 66.577,
+        "020-bonus": 67.615,
+        "021-sweep": 66.903,
+        "022-night-watch": 67.409
+      },
+      "distinct": 22
+    }
+  ]
+}

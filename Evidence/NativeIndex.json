@@ -1,0 +1,135 @@
+{
+  "source": [
+    "V/LumingCampFighter/LumingCampFighter.uproject",
+    "starter/LumingCampStarter/LumingCampStarter.uproject"
+  ],
+  "sdk": {
+    "folder": "outputs/14732/sdk-20261230-105546-986666",
+    "receipt": "16262f7b35e413dace1255a163c68c6c5b13308b94f3b4c8b22a9138003ae567",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 6057,
+      "stop": ""
+    }
+  },
+  "starter": {
+    "folder": "outputs/14732/starter-20261230-105551-112950",
+    "receipt": "1e867949c12075a161a6efadab9b710894d677aa1d1df57e10e4e1ba0d9ed519",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 4135,
+      "stop": ""
+    }
+  },
+  "reference": {
+    "folder": "outputs/14732/reference-20261230-113349-251871",
+    "receipt": "319c19af4bee4ea6de866d1da041c052be314af4c834400ece5b279daabcfbf2",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 3160,
+      "stop": "",
+      "jobOnlyTrims": []
+    }
+  },
+  "tests": {
+    "folder": "outputs/14732/tests-20261230-113421-724958",
+    "receipt": "f28ff016c0d1c7983e3d9f77976d83acc6923b834b2004f19cf1f9b48ef991fd",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 1844,
+      "stop": "",
+      "jobOnlyTrims": [
+        {
+          "at": "2026-12-30T11:35:06+08:00",
+          "process": "UnrealEditor-Cmd.exe",
+          "freeBeforeMiB": 1844,
+          "ok": true,
+          "code": 0
+        }
+      ]
+    },
+    "cases": [
+      {
+        "fullTestPath": "Luming.Combat.GuardAndTiming",
+        "state": "Success",
+        "errors": 0,
+        "warnings": 0
+      },
+      {
+        "fullTestPath": "Luming.Progression.ThreeClear",
+        "state": "Success",
+        "errors": 0,
+        "warnings": 0
+      }
+    ],
+    "reportSHA256": "221b48fadf4a149af3642644bf94f37a4851e6587237d30df98077a56b775ae4"
+  },
+  "package": {
+    "folder": "outputs/14732/package-20261230-113517-054554",
+    "receipt": "5a0d26317b7431f8bd3744b5c38f9e70905b3ac64cd8c85ee6f831fa7c6d9ea7",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 1688,
+      "stop": "",
+      "jobOnlyTrims": [
+        {
+          "at": "2026-12-30T11:36:16+08:00",
+          "process": "link.exe",
+          "freeBeforeMiB": 1826,
+          "ok": true,
+          "code": 0
+        },
+        {
+          "at": "2026-12-30T11:36:26+08:00",
+          "process": "link.exe",
+          "freeBeforeMiB": 1811,
+          "ok": true,
+          "code": 0
+        },
+        {
+          "at": "2026-12-30T11:36:36+08:00",
+          "process": "link.exe",
+          "freeBeforeMiB": 1688,
+          "ok": true,
+          "code": 0
+        }
+      ]
+    },
+    "files": {
+      "Archive\\Windows\\LumingCampFighter\\Binaries\\Win64\\LumingCampFighter.exe": {
+        "bytes": 367397376,
+        "sha256": "07c8219e507fa3d84d4f26e0d1c0184e0333640aa577a2e4edac59463c253310"
+      },
+      "Archive\\Windows\\LumingCampFighter\\Content\\Paks\\LumingCampFighter-Windows.pak": {
+        "bytes": 21739918,
+        "sha256": "d7a9612713deb74c53ac18ebbb3500868417ebada6cd87f9c975a25be76c0919"
+      },
+      "uebp_LogFolder\\Log.txt": {
+        "bytes": 199645,
+        "sha256": "b37027e62473aa669b747f7914ffa315bb8e7c04f57ef5a7b75bc4b267919c18"
+      }
+    },
+    "packageEntry": [
+      "outputs/14732/package-20261230-113517-054554/Archive/Windows/LumingCampFighter.exe"
+    ],
+    "bytes": 996490050
+  },
+  "packagedRuns": [
+    {
+      "folder": "outputs/14732/play-20261230-113837-961275",
+      "exit": {
+        "exitCode": 0,
+        "lowestMiB": 4013,
+        "stop": "",
+        "jobOnlyTrims": []
+      },
+      "render": "UE D3D12 offscreen 1920x1080",
+      "input": "UE Exec + Defer with fixed 60 Hz steps, no OS key input",
+      "frames": 22,
+      "uniquePixelHashes": 22,
+      "receiptSHA": "567f554562cdfc82087dae76bedd2e55c5266d07bfd744cbfac03e49aa1673fe",
+      "logSHA": "7166d9e9eae48647653d31b7fe6b00b4b0754dbc6a07b95b49690394939c42e8"
+    }
+  ],
+  "reviewRecord": "outputs/14732/Review.md"
+}

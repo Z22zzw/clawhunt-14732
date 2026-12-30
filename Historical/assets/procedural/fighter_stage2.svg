@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="420" viewBox="0 0 300 420">
+<!-- 林间猎手傀儡: original procedural silhouette, primitives only -->
+
+<circle cx="150" cy="82" r="42" fill="#d8b98a"/>
+<rect x="104" y="118" width="92" height="150" rx="26" fill="#2e7a45"/>
+<rect x="188" y="140" width="86" height="30" rx="15" fill="#2e7a45"/>
+<circle cx="282" cy="155" r="22" fill="#d8b98a"/>
+<rect x="112" y="262" width="30" height="128" rx="12" fill="#2e7a45"/>
+<rect x="162" y="262" width="30" height="128" rx="12" fill="#2e7a45"/>
+<rect x="104" y="386" width="48" height="16" rx="6" fill="#222222"/>
+<rect x="154" y="386" width="48" height="16" rx="6" fill="#222222"/>
+<circle cx="166" cy="76" r="6" fill="#141414"/>
+</svg>

@@ -1,0 +1,60 @@
+{
+  "gate": {
+    "sample": {
+      "time": "2026-12-30T11:38:37+08:00",
+      "MiB": 4562,
+      "C": 6153,
+      "D": 15726,
+      "heavy": []
+    },
+    "preflight": "Preflight-20261230-113836-422.json",
+    "blocked": []
+  },
+  "package": "package-20261230-113517-054554",
+  "sha": "07c8219e507fa3d84d4f26e0d1c0184e0333640aa577a2e4edac59463c253310",
+  "args": [
+    "<WORKSPACE>\\outputs\\14732\\package-20261230-113517-054554\\Archive\\Windows\\LumingCampFighter\\Binaries\\Win64\\LumingCampFighter.exe",
+    "-unattended",
+    "-RenderOffscreen",
+    "-NoSplash",
+    "-NoP4",
+    "-NoSound",
+    "-windowed",
+    "-ResX=1920",
+    "-ResY=1080",
+    "-UseFixedTimeStep",
+    "-fps=60",
+    "-seconds=56",
+    "-Exec=<WORKSPACE>/outputs/14732/play-20261230-113837-961275/Binaries/0.txt",
+    "-UserDir=<WORKSPACE>\\outputs\\14732\\play-20261230-113837-961275\\User",
+    "-AbsLog=<WORKSPACE>\\outputs\\14732\\play-20261230-113837-961275\\Player.log",
+    "-graphicsadapter=0",
+    "-preferNvidia",
+    "-corelimit=4"
+  ],
+  "frameIntents": {
+    "12": "001-camp",
+    "43": "002-guard",
+    "77": "003-after-guard",
+    "252": "004-guard-goal",
+    "267": "005-opener",
+    "281": "006-follow-up",
+    "375": "007-chain",
+    "737": "008-round1",
+    "759": "009-trail",
+    "816": "010-intercept",
+    "937": "011-round2-goal",
+    "1062": "012-blowback",
+    "1518": "013-round2",
+    "1543": "014-chief",
+    "1568": "015-exchange",
+    "1631": "016-round3-goal",
+    "1809": "017-pressure",
+    "2115": "018-closing",
+    "2663": "019-round3",
+    "2692": "020-bonus",
+    "2730": "021-sweep",
+    "2831": "022-night-watch"
+  },
+  "method": "Packaged Windows Development EXE with UE Enhanced Input key commands and UE Shot. Offscreen RHI. Programmed inputs, not a manual play or performance benchmark."
+}
